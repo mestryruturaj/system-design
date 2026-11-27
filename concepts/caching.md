@@ -15,3 +15,36 @@
 - Server checks whether data is available at the cache level
 - If yes then it is a cache hit and the response is returned from the data available in the cache
 - If no then it is a cache miss. Server then makes the request to the DB to get the required data. Fetched data is then written to cache for serving further requests and then the response is returned.
+
+## 27-11-2026
+
+### What are different caching types?
+
+Caching can be implemented at different caching layers depending on where the data is stored and applications access it.
+
+#### Application Server Cache
+
+- Caching is implemented at the application server level within the application or alongside application.
+- Each application server carries its own copy of cached data
+- The data is duplicated per application node hence it is difficult to maintain and update the data copies
+  ![Application server cache request flow](../resources/caching-app-server.webp)
+
+#### Distributed Cache
+
+- Caching is implemented on different server nodes using the partitioning mechanism.
+- The data is partioned amongst nodes. The data amongst all the nodes is disjoint
+- Caching client or routing mechanism is used to identify the node for the requested key
+  ![Distributed cache request flow](../resources/caching-distributed.webp)
+
+#### Global Cache
+
+- Caching is implemented as a common caching layer and is accessible by multiple application servers
+- Maintains a single copy of the cached data
+- Distributed cache and global cache may not be mutually exclusive. Both can be implemented together to serve the requests efficiently.
+  ![Global cache request flow](../resources/caching-global.webp)
+
+#### CDN (Content Delivery Network)
+
+- CDN caches eligible content to geographically distributed edge servers, reducing latency and reducing requests to application origin server
+- CDN caches static data such as JS, HTML, CSS, media files etc
+  ![CDN request flow](../resources/caching-cdn.webp)
