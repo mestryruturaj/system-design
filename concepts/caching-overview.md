@@ -20,7 +20,7 @@
 
 ### What are different caching types?
 
-Caching can be implemented at different caching layers depending on where the data is stored and applications access it.
+Caching can be implemented at different caching layers depending on where the data is stored and how applications access it.
 
 #### Application Server Cache
 
@@ -48,3 +48,19 @@ Caching can be implemented at different caching layers depending on where the da
 - CDN caches eligible content to geographically distributed edge servers, reducing latency and reducing requests to application origin server
 - CDN caches static data such as JS, HTML, CSS, media files etc
   ![CDN request flow](../resources/caching-cdn.webp)
+
+## 01-12-2026
+
+### Cache Invalidation
+
+Cache invalidation removes or updates cached entried when the underlying data changes or the cached value is outdated
+
+- Cache invalidation is necessary to never serve the invalid or stale data
+- Frequently used invalidation strategies include Time-to-live, event-driven invalidation, direct invalidation through application when the write to db is successful
+
+### Cache Eviction
+
+Cache eviction is a process of emptying or removing cached entries when more space is required to insert new entries
+
+- Frequently used cache eviction policies are Least-Recently-Used, Least-Frequently-Used, First-In-First-Out
+- Cache eviction only removes the cached entries and usually does not touch the primary source of data (i.e. Database)
