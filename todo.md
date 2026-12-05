@@ -39,3 +39,4 @@
   Reading material: Redis - https://docs.google.com/document/d/1k4nzubvtX_yLctUT4VWK8ZJt4KCcOEdRJdxQgWCaiU8/edit#heading=h.jyks8brdqpi5
   Pragy7:01 AM
   Class Summary: https://docs.google.com/document/d/1taRE46pRaW5HMO1QHLQCug5oEguPHd5p/edit#heading=h.gjdgxs
+  Replication in MYSQL: https://docs.google.com/document/d/1w0dCLJgqfnC8ylWCLCj3yCVkLwfBTvx2QuVTIUKPtAI/edit
